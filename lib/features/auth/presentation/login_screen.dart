@@ -29,9 +29,23 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
   }
 
   Future<void> _onSubmit() async {
-    await ref.read(loginControllerProvider.notifier).submit();
+    final success = await ref.read(loginControllerProvider.notifier).submit();
     if (!mounted) return;
-    context.go('/home');
+    
+    if (success) {
+      context.go('/home');
+    } else {
+      final errorMsg = ref.read(loginControllerProvider).errorMessage;
+      if (errorMsg != null) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text(errorMsg),
+            backgroundColor: Colors.red,
+            behavior: SnackBarBehavior.floating,
+          ),
+        );
+      }
+    }
   }
 
   @override
