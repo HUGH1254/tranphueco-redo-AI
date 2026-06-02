@@ -17,7 +17,7 @@ class SplashLoader extends StatelessWidget {
             borderRadius: BorderRadius.circular(2),
             child: Stack(
               children: [
-                Container(height: 2, color: Colors.white.withOpacity(0.10)),
+                Container(height: 2, color: Colors.white.withValues(alpha: 0.10)),
                 AnimatedFractionallySizedBox(
                   duration: const Duration(milliseconds: 100),
                   widthFactor: progress,

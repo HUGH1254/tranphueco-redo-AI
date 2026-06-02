@@ -114,7 +114,7 @@ class HomeSkeleton extends StatelessWidget {
 
 class _Shimmer extends StatelessWidget {
   final double height;
-  const _Shimmer({super.key, required this.height});
+  const _Shimmer({required this.height});
 
   @override
   Widget build(BuildContext context) {

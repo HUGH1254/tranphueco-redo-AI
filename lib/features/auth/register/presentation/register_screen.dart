@@ -34,7 +34,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
     ref.listen(registerControllerProvider.select((v) => v.done), (_, isDone) {
       if (isDone) {
         Future.delayed(const Duration(milliseconds: 2500), () {
-          if (!mounted) return;
+          if (!context.mounted) return;
           context.go('/login?phone=${s.phone}&pwd=${s.password}');
         });
       }

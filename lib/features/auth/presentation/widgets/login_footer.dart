@@ -37,7 +37,7 @@ class LoginFooter extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.end,
                 children: [
                   GestureDetector(
-                    onTap: () => context.go('/register'),
+                    onTap: () => context.push('/register'),
                     child: RichText(
                       textAlign: TextAlign.center,
                       text: const TextSpan(

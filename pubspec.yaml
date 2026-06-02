@@ -13,7 +13,6 @@ dependencies:
 
   # State management
   flutter_riverpod: ^2.5.1
-  riverpod_annotation: ^2.3.5
 
   # Routing
   go_router: ^14.0.2
@@ -34,6 +33,8 @@ dependencies:
     sdk: flutter
   dio: ^5.9.2
   shared_preferences: ^2.5.5
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.8
 
 dev_dependencies:
   flutter_test:
